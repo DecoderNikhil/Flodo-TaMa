@@ -1,9 +1,9 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
-from . import models
-from .database import engine
-from .routers import tasks
+import models
+from database import engine
+from routers import tasks
 
 # Create DB tables
 models.Base.metadata.create_all(bind=engine)
